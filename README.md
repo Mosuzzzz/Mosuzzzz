@@ -25,6 +25,6 @@
 
 ## 📌 Current Interests
 
-- Backend Development
+- Networking
 - DevOps
 
