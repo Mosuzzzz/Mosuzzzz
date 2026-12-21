@@ -4,7 +4,6 @@
 
 </div>
 
----
 
 
 - Email: `devpatiphan@gmail.com`
