@@ -2,8 +2,6 @@
 
 # 👋 Hey, I'm Mosu!
 
-### Just do whatever project I need bro, But no project is finished either.
-
 </div>
 
 ---
